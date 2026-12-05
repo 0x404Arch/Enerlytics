@@ -44,7 +44,7 @@ python manage.py import_insights   # clean + load data/jsondata.json
 python manage.py train_model       # train the PESTLE classifier
 python manage.py runserver
 ```
-Without a `DATABASE_URL`, Django falls back to the local `db.sqlite3`.
+> Without a `DATABASE_URL`, Django falls back to the local `db.sqlite3`.
 
 ## Dashboard Features
 
@@ -100,7 +100,7 @@ Enerlytics supports:
 - **Market & Sustainability Monitoring**
 - **Executive Decision Support**
 
-The dashboard helps stakeholders quickly understand **what is happening, where, and how impactful it is**.
+> The dashboard helps stakeholders quickly understand **what is happening, where, and how impactful it is**.
 
 ## Dataset Description
 
