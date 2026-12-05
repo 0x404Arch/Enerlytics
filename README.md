@@ -119,18 +119,17 @@ The `import_insights` command normalizes the raw JSON before loading: it trims w
 ## Project Structure
 ```
 enerlytics/
-├── config/            # Django project settings & URLs
-├── dashboard/         # Dashboard views, templates (HTMX partials), URLs
-├── insights/          # Insight model, filtering/aggregation services,
-│                      #   and the import_insights management command
-├── ml/                # PESTLE classifier: training pipeline, prediction API,
-│                      #   train_model command, notebook, and artifacts
-├── data/              # Source dataset (jsondata.json)
-├── static/            # CSS, Chart.js rendering logic, screenshots
-├── templates/         # Base template (HTMX + Chart.js)
-├── Dockerfile         # Production container build
-├── docker-entrypoint.sh # First-boot setup: migrate, import data, train model
-└── docker-compose.yml # Web + Postgres services
+├── config/                # Django project settings & URLs
+├── dashboard/             # Dashboard views, templates (HTMX partials), URLs
+├── insights/              # Insight model, filtering/aggregation services, and the import_insights management command
+├── ml/                    # PESTLE classifier: training pipeline, prediction API,
+│                          # train_model command, notebook, and artifacts
+├── data/                  # Source dataset (jsondata.json)
+├── static/                # CSS, Chart.js rendering logic, screenshots
+├── templates/             # Base template (HTMX + Chart.js)
+├── Dockerfile             # Production container build
+├── docker-entrypoint.sh   # First-boot setup: migrate, import data, train model
+└── docker-compose.yml     # Web + Postgres services
 ```
 
 ## Testing
